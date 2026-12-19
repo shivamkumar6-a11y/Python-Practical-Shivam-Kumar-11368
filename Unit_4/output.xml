@@ -1,0 +1,45 @@
+<?xml version="1.0" ?>
+<students>
+  <student id="1">
+    <name>Aarav</name>
+    <branch>CSE</branch>
+    <score>82.0</score>
+    <status>Pass</status>
+  </student>
+  <student id="2">
+    <name>Diya</name>
+    <branch>ECE</branch>
+    <score>74.0</score>
+    <status>Pass</status>
+  </student>
+  <student id="4">
+    <name>Meera</name>
+    <branch>ME</branch>
+    <score>91.0</score>
+    <status>Pass</status>
+  </student>
+  <student id="6">
+    <name>Sara</name>
+    <branch>ME</branch>
+    <score>67.0</score>
+    <status>Pass</status>
+  </student>
+  <student id="8">
+    <name>Anaya</name>
+    <branch>ECE</branch>
+    <score>88.0</score>
+    <status>Pass</status>
+  </student>
+  <student id="10">
+    <name>Tina</name>
+    <branch>CSE</branch>
+    <score>95.0</score>
+    <status>Pass</status>
+  </student>
+  <student id="12">
+    <name>Zoya</name>
+    <branch>ME</branch>
+    <score>79.0</score>
+    <status>Pass</status>
+  </student>
+</students>
